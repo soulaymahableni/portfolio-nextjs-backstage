@@ -5,7 +5,7 @@ const profile = {
   fullName: 'Soulayma Hableni',
   jobTitle: 'Étudiante DevOps & Cloud',
   email: 'ton.email@example.com',
-  about: "Passionnée par l'automatisation, le Platform Engineering et le Cloud.",
+  about: "Passionnée par l'automatisation, le Platform Engineering et le Cloud. Démo du 27 novembre !",
 };
 const skills = ['Docker', 'Kubernetes', 'GitHub Actions', 'Backstage', 'Ansible', 'Terraform', 'Next.js', 'Linux'];
 const certifications = [
